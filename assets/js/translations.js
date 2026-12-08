@@ -5,6 +5,7 @@ const translations = {
     label_server_ip: 'Server IP:',
     btn_copy_ip: 'Copy IP',
     btn_edit: 'Edit',
+    btn_share: 'Share',
     btn_set_node: 'Set Node',
     label_online_players: 'Online Players',
     btn_player_lookup: 'Player Lookup',
@@ -44,8 +45,6 @@ const translations = {
     settings_title: 'Settings',
     settings_theme: 'Theme',
     settings_lang: 'Language',
-    settings_privacy_title: 'Privacy',
-    privacy_label: 'Analytics',
     settings_sync_theme: 'Sync theme across sites',
     settings_sync_theme_hint:
       'When enabled, your theme preference is shared across all BananaBrother77 websites via a cookie.',
@@ -64,11 +63,6 @@ const translations = {
     '404_btn_reload': "Reload (Won't help)",
     '404_protip': "Pro Tip: I don't know, what did you expect?",
     lang_name: 'English',
-    cookie_title: 'Privacy Notice',
-    cookie_text:
-      'This site uses Google Analytics for anonymous traffic measurement.',
-    cookie_accept: 'Accept',
-    cookie_decline: 'Decline',
   },
   de: {
     sidebar_title: 'Server',
@@ -76,6 +70,7 @@ const translations = {
     label_server_ip: 'Server-IP:',
     btn_copy_ip: 'IP kopieren',
     btn_edit: 'Bearbeiten',
+    btn_share: 'Teilen',
     btn_set_node: 'Knoten setzen',
     label_online_players: 'Online-Spieler',
     btn_player_lookup: 'Spielersuche',
@@ -115,8 +110,6 @@ const translations = {
     settings_title: 'Einstellungen',
     settings_theme: 'Erscheinungsbild',
     settings_lang: 'Sprache',
-    settings_privacy_title: 'Datenschutz',
-    privacy_label: 'Analysen',
     settings_sync_theme: 'Theme seitenübergreifend synchronisieren',
     settings_sync_theme_hint:
       'Wenn aktiviert, wird deine Theme-Auswahl auf allen BananaBrother77-Webseiten per Cookie geteilt.',
@@ -135,11 +128,6 @@ const translations = {
     '404_btn_reload': 'Neu laden (Hilft nicht)',
     '404_protip': 'Pro-Tipp: Keine Ahnung. Was hast du erwartet?',
     lang_name: 'Deutsch',
-    cookie_title: 'Datenschutzhinweis',
-    cookie_text:
-      'Diese Seite nutzt Google Analytics für anonyme Verkehrsmessung.',
-    cookie_accept: 'Akzeptieren',
-    cookie_decline: 'Ablehnen',
   },
 };
 

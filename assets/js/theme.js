@@ -77,7 +77,6 @@ const closeModalBtn = document.getElementById('closeModalBtn');
 const themeBtns = document.querySelectorAll('.theme-btn');
 const langSwitchBtn = document.getElementById('langSwitchBtn');
 const syncThemeSwitch = document.getElementById('syncThemeSwitch');
-const privacyToggleBtn = document.getElementById('privacyToggleBtn');
 
 // ============================================================
 // SETTINGS MODAL
@@ -124,26 +123,4 @@ if (syncThemeSwitch) {
   });
 }
 
-// ============================================================
-// PRIVACY TOGGLE
-// ============================================================
 
-const CONSENT_KEY = 'cookie-consent';
-
-function isAnalyticsEnabled() {
-  return localStorage.getItem(CONSENT_KEY) === 'accepted';
-}
-
-setSwitchState(privacyToggleBtn, isAnalyticsEnabled());
-
-if (privacyToggleBtn) {
-  privacyToggleBtn.addEventListener('click', () => {
-    if (isAnalyticsEnabled()) {
-      if (typeof window.declineCookies === 'function') window.declineCookies();
-    } else if (typeof window.acceptCookies === 'function') {
-      window.acceptCookies();
-    }
-
-    setSwitchState(privacyToggleBtn, isAnalyticsEnabled());
-  });
-}

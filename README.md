@@ -1,13 +1,13 @@
 # MCServerStatus
 
-Check the live status of any Minecraft server — online players, version, MOTD, server icon, saved servers, MCServerHost node status, and player lookups.
+Check the live status of any Minecraft server: online players, version, MOTD, server icon, saved servers, MCServerHost node status, and player lookups.
 
 ## Features
 
-- **Server Status** — ping any Java or Bedrock server and see online players, version, MOTD, and icon.
-- **Saved Servers** — keep a list of servers with favourites and quick switching.
-- **Node Status** — live MCServerHost node metrics (latency, uptime, CPU, memory, storage).
-- **Player Lookup** — look up a player's UUID and skin, rendered in 3D.
+- **Server Status**: ping any Java or Bedrock server and see online players, version, MOTD, and icon.
+- **Saved Servers**: keep a list of servers with favourites and quick switching.
+- **Node Status**: live MCServerHost node metrics (latency, uptime, CPU, memory, storage).
+- **Player Lookup**: look up a player's UUID and skin, rendered in 3D.
 
 ## Development
 

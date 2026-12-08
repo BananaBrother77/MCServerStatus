@@ -7,10 +7,7 @@
       name="description"
       content="Check the live status of any Minecraft server - online players, version, MOTD, node status, and more. MCServerStatus by BananaBrother77."
     />
-    <meta
-      property="og:title"
-      content="MCServerStatus | BananaBrother77"
-    />
+    <meta property="og:title" content="MCServerStatus | BananaBrother77" />
     <meta
       property="og:description"
       content="Check the live status of any Minecraft server - online players, version, MOTD, node status, and more."
@@ -25,10 +22,7 @@
       content="https://raw.githubusercontent.com/BananaBrother77/global-assets/refs/heads/main/profile.jpeg"
     />
     <meta name="twitter:card" content="summary" />
-    <meta
-      name="twitter:title"
-      content="MCServerStatus | BananaBrother77"
-    />
+    <meta name="twitter:title" content="MCServerStatus | BananaBrother77" />
     <meta
       name="twitter:description"
       content="Check the live status of any Minecraft server - online players, version, MOTD, node status, and more."
@@ -37,49 +31,19 @@
       name="twitter:image"
       content="https://raw.githubusercontent.com/BananaBrother77/global-assets/refs/heads/main/profile.jpeg"
     />
-    <link
-      rel="canonical"
-      href="https://mcserverstatus.bananabrother77.dev/"
-    />
+    <link rel="canonical" href="https://mcserverstatus.bananabrother77.dev/" />
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
     <title>MCServerStatus | BananaBrother77</title>
     <link rel="stylesheet" href="assets/css/style.css" />
+    <script
+      defer
+      src="https://maximerix.dev/assets/js/yomi.js"
+      data-yomi-site="e5b587137f3bf2c68ae7132859f5691d"
+      data-yomi-slug="rose-blueberry-dip"
+    ></script>
   </head>
 
   <body class="">
-    <!-- ============================================================
-         SIDEBAR TOGGLE BUTTON
-         ============================================================ -->
-    <div class="serverListWrapper">
-      <button
-        class="menu-btn"
-        id="serverListBtn"
-        type="button"
-        aria-label="Saved Servers"
-        title="Saved Servers"
-      >
-        <i data-lucide="server" width="35" height="35"></i>
-      </button>
-      <button
-        class="menu-btn"
-        id="shareServerBtn"
-        type="button"
-        aria-label="Share Server"
-        title="Share Server"
-      >
-        <i data-lucide="square-arrow-up-right" width="35" height="35"></i>
-      </button>
-      <button
-        class="menu-btn"
-        id="settingsBtn"
-        type="button"
-        aria-label="Settings"
-        title="Settings"
-      >
-        <i data-lucide="settings" width="35" height="35"></i>
-      </button>
-    </div>
-
     <!-- ============================================================
          SIDEBAR
          ============================================================ -->
@@ -106,15 +70,15 @@
          MAIN CONTENT
          ============================================================ -->
     <main class="app-wrapper">
-      <!-- Server Header -->
-      <section class="serverStatus reveal">
-        <div class="container">
+      <!-- App Header — current server + actions -->
+      <header class="app-header">
+        <div class="app-server">
           <img
             src="https://raw.githubusercontent.com/BananaBrother77/global-assets/refs/heads/main/profile.jpeg"
             alt="Server Icon"
             id="serverIconImg"
           />
-          <div class="server-info">
+          <div class="app-server-info">
             <h1 id="serverName">MCServerHost</h1>
             <p id="statusText">
               <span class="status-dot" id="statusDot"></span>
@@ -123,6 +87,39 @@
           </div>
         </div>
 
+        <nav class="app-header-actions">
+          <button
+            class="app-header-btn"
+            id="serverListBtn"
+            type="button"
+            data-i18n-title="sidebar_title"
+          >
+            <i data-lucide="server"></i>
+            <span data-i18n="sidebar_title">Servers</span>
+          </button>
+          <button
+            class="app-header-btn"
+            id="shareServerBtn"
+            type="button"
+            data-i18n-title="btn_share"
+          >
+            <i data-lucide="square-arrow-up-right"></i>
+            <span data-i18n="btn_share">Share</span>
+          </button>
+          <button
+            class="app-header-btn"
+            id="settingsBtn"
+            type="button"
+            data-i18n-title="settings_title"
+          >
+            <i data-lucide="settings"></i>
+            <span data-i18n="settings_title">Settings</span>
+          </button>
+        </nav>
+      </header>
+
+      <!-- Server Stats -->
+      <section class="serverStatus reveal">
         <div class="stats-row" id="serverStatsRow">
           <div class="status-card reveal">
             <i data-lucide="users"></i>
