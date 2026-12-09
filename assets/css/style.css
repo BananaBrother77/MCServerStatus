@@ -269,7 +269,7 @@ body {
   background: var(--panel-bg);
   backdrop-filter: blur(10px);
   border: 1px solid var(--panel-border);
-  border-radius: 20px;
+  border-radius: 8px;
   box-shadow: 0 10px 30px var(--shadow-md);
 }
 
@@ -360,37 +360,24 @@ body {
 #statusText {
   display: flex;
   align-items: center;
-  margin: 0;
-  font-size: 0.8rem;
+  margin-top: 8px;
+  margin-left: 5px;
+  font-size: 0.9rem;
   font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--text-muted);
 }
 
 #serverIconImg {
-  width: 42px;
-  height: 42px;
+  width: 110px;
   object-fit: cover;
   border: 1px solid var(--panel-border);
-  border-radius: 12px;
-  padding: 4px;
+  border-radius: 8px;
+  padding: 10px;
   backdrop-filter: blur(5px);
+  box-shadow: 0 10px 30px var(--shadow-md);
   flex-shrink: 0;
 }
 
-#serverName {
-  max-width: 100%;
-  margin: 0;
-  overflow: hidden;
-  color: var(--text-main);
-  font-size: 1.15rem;
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.01em;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-}
-
+#serverName,
 #nodeName {
   background: linear-gradient(
     147deg,
@@ -563,7 +550,7 @@ body {
   background: var(--panel-bg);
   border: 1px solid var(--panel-border);
   padding: 5px 12px 5px 5px;
-  border-radius: 10px;
+  border-radius: 8px;
   gap: 10px;
   transition:
     transform 0.2s ease,
@@ -578,7 +565,7 @@ body {
 .player-head-icon {
   width: 28px;
   height: 28px;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 .player-name {
@@ -699,78 +686,73 @@ body {
 }
 
 /* ============================================================
-   APP HEADER
+   SIDEBAR
    ============================================================ */
 
-.app-header {
+.serverListWrapper {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 100;
+  gap: 8px;
+}
+
+.menu-btn {
+  position: relative;
+  display: flex;
+  justify-content: center;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  width: 100%;
-  padding: 12px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  text-decoration: none;
   background: var(--panel-bg);
   backdrop-filter: blur(10px);
   border: 1px solid var(--panel-border);
-  border-radius: 20px;
-  box-shadow: 0 10px 30px var(--shadow-md);
-}
-
-.app-server {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-width: 0;
-}
-
-.app-server-info {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
-}
-
-.app-header-actions {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-shrink: 0;
-}
-
-.app-header-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 9px 14px;
-  color: var(--text-muted);
-  font: inherit;
-  font-size: 0.9rem;
-  font-weight: 600;
-  background: transparent;
-  border: 1px solid var(--panel-border);
-  border-radius: 12px;
+  border-radius: 8px;
+  padding: 10px 15px;
+  box-shadow: 0 10px 30px var(--shadow-lg);
   cursor: pointer;
   transition:
-    color 0.2s ease,
+    transform 0.2s ease,
     background 0.2s ease;
 }
 
-.app-header-btn:hover,
-.app-header-btn:focus-visible {
-  color: var(--text-main);
+.menu-btn:hover,
+.menu-btn:focus-visible {
+  transform: scale(1.03);
   background: var(--hover-bg);
 }
 
-.app-header-btn svg {
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
+.menu-btn::after {
+  content: attr(aria-label);
+  position: absolute;
+  left: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%) translateX(-4px);
+  padding: 6px 9px;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  background: var(--bg-purple-light);
+  color: var(--text-main);
+  box-shadow: 0 10px 24px var(--shadow-lg);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
 }
 
-/* ============================================================
-   SIDEBAR
-   ============================================================ */
+.menu-btn:hover::after,
+.menu-btn:focus-visible::after {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
 
 .sidebar {
   position: fixed;
@@ -849,7 +831,7 @@ body {
   gap: 10px;
   background: var(--bg-gradient-3);
   border: 1px solid var(--panel-border);
-  border-radius: 14px;
+  border-radius: 8px;
   padding: 10px 15px;
   box-shadow: 0 10px 30px var(--shadow-lg);
   cursor: pointer;
@@ -926,7 +908,7 @@ body {
   padding: clamp(20px, 5vw, 50px);
   background: var(--bg-purple);
   border: 1px solid var(--panel-border);
-  border-radius: 20px;
+  border-radius: 8px;
   box-shadow: 0 10px 30px var(--shadow-md);
 }
 
@@ -964,7 +946,7 @@ body {
   align-items: center;
   background: var(--panel-bg);
   border: 1px solid var(--panel-border);
-  border-radius: 12px;
+  border-radius: 8cqmax;
   width: 90%;
   transition:
     border-color 0.2s ease,
@@ -1009,7 +991,7 @@ body {
   width: 100%;
   background: var(--input-bg);
   border: 1px solid var(--panel-border);
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 12px 15px;
   color: var(--text-main);
   font-family: inherit;
@@ -1028,7 +1010,7 @@ body {
 .form-input {
   background: var(--panel-bg);
   border: 1px solid var(--panel-border);
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 10px;
   color: var(--text-main);
   font-family: inherit;
@@ -1076,7 +1058,7 @@ body {
   z-index: 9999;
   background: var(--bg-purple);
   border: 1px solid var(--panel-border);
-  border-radius: 20px;
+  border-radius: 8px;
   padding: 25px;
   box-shadow: 0 10px 30px var(--shadow-md);
   display: flex;
@@ -1130,7 +1112,7 @@ body {
   cursor: pointer;
   color: var(--text-muted);
   padding: 2px 4px;
-  border-radius: 6px;
+  border-radius: 8px;
   vertical-align: middle;
 }
 
@@ -1149,7 +1131,7 @@ body {
   cursor: pointer;
   color: var(--text-muted);
   padding: 2px 4px;
-  border-radius: 6px;
+  border-radius: 8px;
   vertical-align: middle;
 }
 
@@ -1176,7 +1158,7 @@ body {
   cursor: pointer;
   color: var(--text-muted);
   padding: 2px 4px;
-  border-radius: 6px;
+  border-radius: 8px;
   vertical-align: middle;
 }
 
@@ -1393,7 +1375,7 @@ body {
 
 .select-options li {
   padding: 10px;
-  border-radius: 5px;
+  border-radius: 8px;
   font-weight: 600;
   font-size: 1rem;
   cursor: pointer;
@@ -1525,30 +1507,12 @@ body {
    ============================================================ */
 
 @media (max-width: 768px) {
+  body {
+    padding-bottom: 92px;
+  }
+
   .app-wrapper {
     padding: 0 10px;
-  }
-
-  .app-header {
-    gap: 10px;
-    padding: 10px 12px;
-    border-radius: 16px;
-  }
-
-  .app-header-btn {
-    padding: 9px;
-  }
-
-  .app-header-btn span {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-    border: 0;
   }
 
   .serverStatus {
@@ -1590,20 +1554,57 @@ body {
     width: 100%;
   }
 
+  .serverListWrapper {
+    top: auto;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-direction: row;
+    gap: 6px;
+    padding: 6px;
+    border: 1px solid var(--panel-border);
+    border-radius: 8px;
+    background: rgba(10, 10, 10, 0.74);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 14px 34px var(--shadow-xl);
+  }
+
+  .menu-btn {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border-radius: 8px;
+    box-shadow: none;
+  }
+
+  .menu-btn svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .menu-btn::after {
+    left: 50%;
+    top: auto;
+    bottom: calc(100% + 10px);
+    transform: translateX(-50%) translateY(4px);
+  }
+
+  .menu-btn:hover::after,
+  .menu-btn:focus-visible::after {
+    transform: translateX(-50%) translateY(0);
+  }
+
   .container {
     flex-direction: column;
     text-align: center;
   }
 
-  .app-server {
-    gap: 10px;
+  #serverIconImg {
+    width: 70px;
   }
 
-  #serverIconImg {
-    width: 36px;
-    height: 36px;
-    border-radius: 10px;
-    padding: 3px;
+  #statusText {
+    justify-content: center;
   }
 
   .actions,
@@ -1733,7 +1734,7 @@ body {
 .settings-modal .modal {
   background: var(--bg-purple-light);
   border: 1px solid var(--panel-border);
-  border-radius: 20px;
+  border-radius: 8px;
   padding: 32px;
   width: 100%;
   max-width: 480px;
@@ -1809,7 +1810,7 @@ body {
   align-items: center;
   justify-content: center;
   padding: 12px 8px;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 2px solid transparent;
   background: var(--panel-bg);
   color: var(--text-muted);
@@ -1928,7 +1929,7 @@ body {
   gap: 12px;
   width: 100%;
   padding: 14px 18px;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 2px solid var(--panel-border);
   background: var(--panel-bg);
   color: var(--text-main);
