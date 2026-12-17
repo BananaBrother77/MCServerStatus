@@ -217,7 +217,7 @@ body {
 .serverStatus,
 .server-ip-section {
   background: var(--surface);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
 }
 
@@ -313,7 +313,7 @@ body {
 #serverIconImg {
   width: 110px;
   object-fit: cover;
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   padding: 10px;
   flex-shrink: 0;
@@ -473,7 +473,7 @@ body {
   display: flex;
   align-items: center;
   background: var(--surface);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   padding: 5px 12px 5px 5px;
   border-radius: var(--radius, 8px);
   gap: 10px;
@@ -629,7 +629,7 @@ body {
   color: var(--text-secondary);
   text-decoration: none;
   background: var(--surface);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   padding: 10px 15px;
   cursor: pointer;
@@ -651,7 +651,7 @@ body {
   top: 50%;
   transform: translateY(-50%) translateX(-4px);
   padding: 6px 9px;
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   background: var(--bg-elevated);
   color: var(--text);
@@ -679,7 +679,7 @@ body {
   width: 350px;
   height: 100%;
   background: var(--bg-elevated);
-  border-right: 1px solid var(--border);
+  border-right: 2px solid var(--border);
   z-index: 10001;
   padding: 20px;
   transform: translateX(-100%);
@@ -747,7 +747,7 @@ body {
   align-items: center;
   gap: 10px;
   background: var(--surface);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   padding: 10px 15px;
   cursor: pointer;
@@ -820,7 +820,7 @@ body {
   overflow-y: auto;
   padding: clamp(20px, 5vw, 50px);
   background: var(--bg);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
 }
 
@@ -850,7 +850,7 @@ body {
   display: flex;
   align-items: center;
   background: var(--surface);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   width: 90%;
   transition:
@@ -895,7 +895,7 @@ body {
 .edit-input {
   width: 100%;
   background: var(--input-bg);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   padding: 12px 15px;
   color: var(--text);
@@ -914,7 +914,7 @@ body {
 
 .form-input {
   background: var(--surface);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   padding: 10px;
   color: var(--text);
@@ -962,7 +962,7 @@ body {
   transform: translate(-50%, -50%);
   z-index: 9999;
   background: var(--bg);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   padding: 25px;
   display: flex;
@@ -1100,7 +1100,7 @@ body {
   height: 20px;
   width: 20px;
   background-color: var(--surface);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   transition: all 0.2s ease;
 }
@@ -1146,7 +1146,7 @@ body {
   width: 100%;
   padding: 10px 15px;
   background: var(--accent);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   color: var(--btn-text);
   display: flex;
@@ -1162,7 +1162,7 @@ body {
   width: auto;
   min-width: 200px;
   background: var(--bg);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: var(--radius, 8px);
   list-style: none;
   padding: 5px;
@@ -1229,7 +1229,7 @@ body {
 .site-footer {
   width: 100%;
   margin-top: auto;
-  border-top: 1px solid var(--border);
+  border-top: 2px solid var(--border);
   padding: 20px 0;
 }
 
@@ -1374,7 +1374,7 @@ body {
     flex-direction: row;
     gap: 6px;
     padding: 6px;
-    border: 1px solid var(--border);
+    border: 2px solid var(--border);
     border-radius: var(--radius, 8px);
     background: var(--overlay-blur);
   }
