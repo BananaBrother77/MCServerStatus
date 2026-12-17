@@ -1,9 +1,9 @@
 {
   "name": "mcserverstatus",
   "version": "1.0.0",
-  "description": "Check the live status of any Minecraft server - online players, version, MOTD, node status, and more.",
+  "description": "Check the live status of any Minecraft server | online players, version, MOTD, node status, and more.",
   "scripts": {
-    "dev": "wrangler pages dev --port 8789 -- vite",
+    "dev": "vite",
     "build": "vite build",
     "preview": "npm run build && wrangler pages dev dist",
     "deploy": "npm run build && wrangler pages deploy dist"

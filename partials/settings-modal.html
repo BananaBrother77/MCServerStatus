@@ -2,13 +2,7 @@
   <div class="modal">
     <div class="modal-header">
       <h2 class="modal-title" data-i18n="settings_title">Settings</h2>
-      <button
-        class="modal-close"
-        id="closeModalBtn"
-        aria-label="Close settings"
-      >
-        &times;
-      </button>
+      <button class="modal-close" id="closeModalBtn" aria-label="Close settings">&times;</button>
     </div>
     <div class="modal-body">
       <div class="settings-section">
@@ -56,6 +50,26 @@
           >
             Pink
           </button>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <h3 class="settings-section-title" data-i18n="settings_radius">
+          Border Radius
+        </h3>
+        <p class="settings-desc" data-i18n="settings_radius_desc">
+          Adjust the roundness of panels, buttons and cards.
+        </p>
+        <div class="radius-row">
+          <input
+            type="range"
+            id="radiusSlider"
+            min="0"
+            max="32"
+            value="0"
+            aria-label="Border radius"
+          />
+          <span class="radius-value" id="radiusValue">Default</span>
         </div>
       </div>
       <div class="settings-section">

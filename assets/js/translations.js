@@ -1,3 +1,5 @@
+import { isTypingTarget } from './settings.js';
+
 const translations = {
   en: {
     sidebar_title: 'Servers',
@@ -44,6 +46,9 @@ const translations = {
     label_message: 'Message',
     settings_title: 'Settings',
     settings_theme: 'Theme',
+    settings_radius: 'Border Radius',
+    settings_radius_desc: 'Adjust the roundness of panels, buttons and cards.',
+    settings_radius_default: 'Default',
     settings_lang: 'Language',
     settings_sync_theme: 'Sync theme across sites',
     settings_sync_theme_hint:
@@ -56,7 +61,7 @@ const translations = {
     theme_pink: 'Pink',
     footer_terms: 'Terms',
     footer_privacy: 'Privacy',
-    e404_heading: '- Page Not Found',
+    e404_heading: '| Page Not Found',
     '404_subtitle':
       "Where are you trying to go? What are you looking for? I, of course, don't know that, but I know that you won't find it here.",
     '404_btn_home': 'Go Home',
@@ -109,6 +114,10 @@ const translations = {
     label_message: 'Nachricht',
     settings_title: 'Einstellungen',
     settings_theme: 'Erscheinungsbild',
+    settings_radius: 'Randradius',
+    settings_radius_desc:
+      'Passe die Rundung von Panels, Buttons und Karten an.',
+    settings_radius_default: 'Standard',
     settings_lang: 'Sprache',
     settings_sync_theme: 'Theme seitenübergreifend synchronisieren',
     settings_sync_theme_hint:
@@ -121,7 +130,7 @@ const translations = {
     theme_pink: 'Rosa',
     footer_terms: 'AGB',
     footer_privacy: 'Datenschutz',
-    e404_heading: '- Seite nicht gefunden',
+    e404_heading: '| Seite nicht gefunden',
     '404_subtitle':
       'Wo willst du hin? Was suchst du? Ich wei\u00df es nat\u00fcrlich nicht, aber ich wei\u00df, dass du es hier nicht finden wirst.',
     '404_btn_home': 'Zur Startseite',
@@ -193,3 +202,14 @@ export function toggleLanguage() {
 }
 
 applyTranslations();
+
+const langSwitchBtn = document.getElementById('langSwitchBtn');
+
+if (langSwitchBtn) {
+  langSwitchBtn.addEventListener('click', toggleLanguage);
+}
+
+document.addEventListener('keydown', (e) => {
+  if (isTypingTarget(e.target)) return;
+  if (e.key === 'l') toggleLanguage();
+});

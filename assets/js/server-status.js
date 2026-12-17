@@ -22,10 +22,10 @@ const urlParams = new URLSearchParams(window.location.search);
 let servers = JSON.parse(localStorage.getItem('servers')) || [];
 
 let serverIP =
-  urlParams.get('server') || localStorage.getItem('serverIP') || 'mcsh.io';
+  urlParams.get('server') || localStorage.getItem('serverIP') || 'play.mcsh.io';
 
 let serverName =
-  urlParams.get('name') || localStorage.getItem('serverName') || 'MCServerHost';
+  urlParams.get('name') || localStorage.getItem('serverName') || 'MCSHGames';
 
 let isBedrock = urlParams.get('bedrock') === 'true';
 if (!urlParams.has('bedrock')) {
@@ -172,10 +172,10 @@ function loadServerList() {
     li.innerHTML = `
     <div class="server-button-container">
       <button class="serverBtn" data-ip="${server.ip}" data-name="${server.name}" data-is-bedrock="${server.isBedrock || false}">
-        <i data-lucide="server"></i> 
+        <i data-lucide="server"></i>
         <span>${server.name}${server.isBedrock ? ' (Bedrock)' : ''}</span>
       </button>
-      
+
       <div class="actions">
         <button class="serverBtn delete-btn" id="deleteBtn" data-server="${server.ip}">
           <i data-lucide="Trash2"></i>
@@ -285,7 +285,7 @@ function saveServerInfo() {
 // ============================================================
 
 function getSavedNode() {
-  return nodeSettings[serverIP] ?? 'Ares';
+  return nodeSettings[serverIP] ?? 'none';
 }
 
 function saveNodeForCurrentServer(nodeName) {
@@ -715,7 +715,7 @@ function applyServerChanges() {
       name: serverName,
       isBedrock: isBedrock,
     };
-    
+
     servers.push(foundServer);
   }
 
@@ -921,16 +921,6 @@ function addServerToFavourites(e) {
 // KEYBOARD SHORTCUTS
 // ============================================================
 
-function noOverlayOpen() {
-  return (
-    !document.getElementById('settingsModal')?.classList.contains('show') &&
-    !overlayEls.edit.classList.contains('show') &&
-    !overlayEls.addServer.classList.contains('show') &&
-    !overlayEls.changeNode.classList.contains('show') &&
-    !overlayEls.playerInfo.classList.contains('show')
-  );
-}
-
 document.addEventListener('keydown', (e) => {
   switch (e.key) {
     case 'Escape':
@@ -958,16 +948,6 @@ document.addEventListener('keydown', (e) => {
       if (e.metaKey || e.ctrlKey) {
         e.preventDefault();
         shareLink();
-        break;
-      }
-      if (noOverlayOpen()) {
-        if (
-          document.getElementById('settingsModal')?.classList.contains('show')
-        ) {
-          document.getElementById('settingsModal')?.classList.remove('show');
-        } else {
-          openServerList();
-        }
       }
       break;
   }
